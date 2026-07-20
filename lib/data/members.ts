@@ -1,49 +1,57 @@
 import type { Member } from '@/types';
 
-/** メンバー紹介。1人ずつ縦に表示されます。 */
+/**
+ * メンバー紹介。1人ずつ縦に表示されます。
+ * bio (自己紹介) / sns / gear (好きな機材) は書いた分だけ表示されます。
+ * あとで追加するときは '' の中に書くだけでOK (docs/Customize.md 参照)。
+ */
 export const members: Member[] = [
   {
     id: 'taki',
-    name: 'タキ',
+    name: 'たき',
     nameEn: 'TAKI',
-    role: 'Vocal / Guitar',
+    role: 'Vocal',
     number: '01',
     image: '/images/members/member-01.svg',
-    bio: '歌は実験。今日の声は今日しか録れない。深夜の作業と、朝のコーヒーと、ライブハウスの匂いでできている。',
-    sns: { x: 'https://x.com/', instagram: 'https://www.instagram.com/' },
-    gear: ['Fender Telecaster', 'Shure SM58', '自作VSTプラグイン'],
+    bio: '',
+    sns: {
+      // 例: x: 'https://x.com/xxxx',
+    },
+    gear: [
+      // 例: 'Fender Telecaster',
+    ],
   },
   {
-    id: 'ren',
-    name: 'レン',
-    nameEn: 'REN',
+    id: 'mashu',
+    name: 'ましゅ',
+    nameEn: 'MASHU',
     role: 'Guitar',
     number: '02',
     image: '/images/members/member-02.svg',
-    bio: '歪みの配合を毎晩研究している。理想の音は「壁一枚向こうで鳴っている花火」。',
-    sns: { x: 'https://x.com/' },
-    gear: ['Gibson Les Paul', 'ProCo RAT', 'Fender Twin Reverb'],
+    bio: '',
+    sns: {},
+    gear: [],
   },
   {
-    id: 'sora',
-    name: 'ソラ',
-    nameEn: 'SORA',
+    id: 'natsuki',
+    name: 'なつき',
+    nameEn: 'NATSUKI',
     role: 'Bass',
     number: '03',
     image: '/images/members/member-03.svg',
-    bio: '低音は空気。見えないけど全部支えてる。機材車の運転担当。',
-    sns: { instagram: 'https://www.instagram.com/' },
-    gear: ['Fender Jazz Bass', 'Darkglass B7K'],
+    bio: '',
+    sns: {},
+    gear: [],
   },
   {
-    id: 'haru',
-    name: 'ハル',
-    nameEn: 'HARU',
+    id: 'hamo',
+    name: 'はも',
+    nameEn: 'HAMO',
     role: 'Drums',
     number: '04',
     image: '/images/members/member-04.svg',
-    bio: 'BPMより心拍数を信じるタイプ。リハ前のストレッチは欠かさない。',
-    sns: { youtube: 'https://www.youtube.com/' },
-    gear: ['Canopus RFM', 'Zildjian K Custom', 'VF 5A'],
+    bio: '',
+    sns: {},
+    gear: [],
   },
 ];
