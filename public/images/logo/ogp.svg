@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <rect width="1200" height="630" fill="#F5F3EC" opacity="0.4"/>
+  <g stroke="#111111" stroke-width="10" stroke-linecap="round" fill="none">
+    <circle cx="600" cy="240" r="90"/>
+    <path d="M530 310 L670 170"/>
+  </g>
+  <text x="600" y="420" text-anchor="middle" font-family="sans-serif" font-size="56" letter-spacing="16" fill="#111111">ZERO LABORATORY</text>
+  <text x="600" y="480" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="8" fill="#C1121F">FROM ZERO. TO SOMEONE.</text>
+</svg>

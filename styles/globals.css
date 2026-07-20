@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --sub: #f5f3ec;
+  --accent: #c1121f;
+
+  /* フォント (@fontsource でセルフホスティング) */
+  --font-space-grotesk: 'Space Grotesk';
+  --font-inter: 'Inter';
+  --font-zen-kaku: 'Zen Kaku Gothic New';
+  --font-noto-sans-jp: 'Noto Sans JP';
+  --font-marker: 'Permanent Marker';
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--paper);
+  /* 紙のようなごく薄い質感 */
+  background-image: radial-gradient(circle at 50% 0%, rgba(17, 17, 17, 0.02), transparent 60%);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+/* ノイズオーバーレイ (約8%・フィルムグレイン) */
+.noise {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* デスクトップのみネイティブカーソルを隠し、Øカーソルを使用 */
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor,
+  body.custom-cursor a,
+  body.custom-cursor button,
+  body.custom-cursor summary {
+    cursor: none;
+  }
+}
+
+/* 研究ノートの罫線 (MANIFEST セクション) */
+.ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 39px,
+    rgba(17, 17, 17, 0.06) 39px,
+    rgba(17, 17, 17, 0.06) 40px
+  );
+}
+
+/* キーボードフォーカス */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Reduced motion: アニメーションを最小化 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* LOG セクションの Markdown 本文 (react-markdown の出力) */
+.prose-log p {
+  margin-top: 0.75rem;
+}
+.prose-log strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+.prose-log ul {
+  margin-top: 0.75rem;
+  padding-left: 1.1rem;
+  list-style: '— ';
+}
+.prose-log li {
+  margin-top: 0.25rem;
+}
+.prose-log a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.prose-log a:hover {
+  opacity: 0.7;
+}
+.prose-log h1,
+.prose-log h2,
+.prose-log h3 {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* マスキングテープ (ノートやログカードのラフ演出) */
+.tape {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 96px;
+  height: 22px;
+  transform: translateX(-50%) rotate(-2deg);
+  background: rgba(232, 228, 216, 0.9);
+  border-left: 1px dashed rgba(17, 17, 17, 0.15);
+  border-right: 1px dashed rgba(17, 17, 17, 0.15);
+}
