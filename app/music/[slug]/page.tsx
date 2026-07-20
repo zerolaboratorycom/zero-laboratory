@@ -43,7 +43,7 @@ export default async function MusicDetailPage({ params }: Props) {
         <Reveal>
           <Link
             href="/#music"
-            className="inline-flex items-center gap-2 text-[11px] tracking-[0.2em] text-ink/50 transition-colors duration-300 ease-lab hover:text-accent"
+            className="inline-flex items-center gap-2 text-[11px] tracking-[0.2em] text-paper/50 transition-colors duration-300 ease-lab hover:text-accent"
           >
             <ArrowLeft size={13} aria-hidden />
             BACK TO MUSIC
@@ -54,7 +54,7 @@ export default async function MusicDetailPage({ params }: Props) {
           {/* 左: ジャケット + 配信 */}
           <div>
             <Reveal>
-              <div className="relative aspect-square overflow-hidden border-2 border-ink">
+              <div className="relative aspect-square overflow-hidden border-2 border-paper">
                 <Image
                   src={music.cover}
                   alt={`「${music.title}」ジャケット`}
@@ -79,23 +79,23 @@ export default async function MusicDetailPage({ params }: Props) {
               <h1 className="mt-3 font-display text-5xl tracking-tight md:text-6xl">
                 {music.titleEn}
               </h1>
-              <p className="mt-2 font-jp text-sm text-ink/60">「{music.title}」</p>
-              <p className="mt-1 text-[11px] tracking-[0.2em] text-ink/40">
+              <p className="mt-2 font-jp text-sm text-paper/60">「{music.title}」</p>
+              <p className="mt-1 text-[11px] tracking-[0.2em] text-paper/40">
                 RELEASE — {formatDate(music.releaseDate)}
               </p>
             </Reveal>
 
             {music.youtube && (
               <Reveal delay={0.1} className="mt-10">
-                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-ink/40">MUSIC VIDEO</h2>
+                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-paper/40">MUSIC VIDEO</h2>
                 <MvPlayer youtubeId={music.youtube} cover={music.cover} title={music.title} />
               </Reveal>
             )}
 
             {music.lyrics && (
               <Reveal delay={0.15} className="mt-10">
-                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-ink/40">LYRICS / 歌詞</h2>
-                <p className="ruled whitespace-pre-line border border-ink/10 bg-paper p-6 font-jp text-sm leading-[40px] text-ink/80 md:p-8">
+                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-paper/40">LYRICS / 歌詞</h2>
+                <p className="ruled whitespace-pre-line border-2 border-paper bg-paper p-6 font-jp text-sm leading-[40px] text-ink/80 md:p-8">
                   {music.lyrics}
                 </p>
               </Reveal>
@@ -103,11 +103,11 @@ export default async function MusicDetailPage({ params }: Props) {
 
             {music.credits && music.credits.length > 0 && (
               <Reveal delay={0.2} className="mt-10">
-                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-ink/40">CREDITS</h2>
-                <dl className="divide-y divide-ink/10 border-y border-ink/10">
+                <h2 className="mb-4 text-[10px] tracking-[0.3em] text-paper/40">CREDITS</h2>
+                <dl className="divide-y divide-paper/10 border-y border-paper/10">
                   {music.credits.map((c) => (
                     <div key={`${c.role}-${c.name}`} className="grid grid-cols-2 gap-4 py-3">
-                      <dt className="text-[11px] tracking-[0.15em] text-ink/50">{c.role}</dt>
+                      <dt className="text-[11px] tracking-[0.15em] text-paper/50">{c.role}</dt>
                       <dd className="font-jp text-sm">{c.name}</dd>
                     </div>
                   ))}

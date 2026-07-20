@@ -6,7 +6,7 @@ import Button from '@/components/ui/Button';
 import { site } from '@/lib/data/site';
 
 const fieldCls =
-  'w-full border border-ink/20 bg-paper px-4 py-3 font-jp text-sm text-ink placeholder:text-ink/30 transition-colors duration-300 ease-lab focus:border-ink focus:outline-none';
+  'w-full border-2 border-paper/25 bg-transparent px-4 py-3 font-jp text-sm text-paper placeholder:text-paper/30 transition-colors duration-300 ease-lab focus:border-paper focus:outline-none';
 
 /**
  * お問い合わせフォーム (Name / Email / Subject / Message)。
@@ -33,7 +33,7 @@ export default function ContactForm() {
     <form onSubmit={submit} className="space-y-4" aria-label="お問い合わせフォーム">
       <div className="grid gap-4 md:grid-cols-2">
         <label className="block">
-          <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-ink/50">NAME</span>
+          <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-paper/50">NAME</span>
           <input
             type="text"
             required
@@ -45,7 +45,7 @@ export default function ContactForm() {
           />
         </label>
         <label className="block">
-          <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-ink/50">EMAIL</span>
+          <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-paper/50">EMAIL</span>
           <input
             type="email"
             required
@@ -58,7 +58,7 @@ export default function ContactForm() {
         </label>
       </div>
       <label className="block">
-        <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-ink/50">SUBJECT</span>
+        <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-paper/50">SUBJECT</span>
         <input
           type="text"
           required
@@ -69,7 +69,7 @@ export default function ContactForm() {
         />
       </label>
       <label className="block">
-        <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-ink/50">MESSAGE</span>
+        <span className="mb-1.5 block text-[10px] tracking-[0.25em] text-paper/50">MESSAGE</span>
         <textarea
           required
           rows={6}

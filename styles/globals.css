@@ -21,10 +21,10 @@ html {
 }
 
 body {
-  color: var(--ink);
-  background-color: var(--paper);
-  /* 紙のようなごく薄い質感 */
-  background-image: radial-gradient(circle at 50% 0%, rgba(17, 17, 17, 0.02), transparent 60%);
+  color: var(--paper);
+  background-color: var(--ink);
+  /* ライブハウスの暗闇に上からわずかな照明 */
+  background-image: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.04), transparent 60%);
   -webkit-font-smoothing: antialiased;
 }
 

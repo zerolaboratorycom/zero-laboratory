@@ -8,7 +8,7 @@ type Props = {
 };
 
 /** 配信リンクの共通行。存在するリンクだけを表示します。 */
-export default function StreamingLinks({ music, tone = 'light' }: Props) {
+export default function StreamingLinks({ music, tone = 'dark' }: Props) {
   const toneCls =
     tone === 'dark'
       ? 'border-paper text-paper hover:bg-paper hover:text-ink'

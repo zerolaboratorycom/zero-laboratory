@@ -11,9 +11,9 @@ type Props = { music: Music };
 /** 02 LATEST — 最新MV・最新曲。 */
 export default function LatestMusicSection({ music }: Props) {
   return (
-    <section id="latest" className="bg-ink px-5 py-24 text-paper md:py-36">
+    <section id="latest" className="px-5 py-24 md:py-36">
       <div className="mx-auto max-w-site md:px-8">
-        <SectionTitle no="02" title="LATEST" titleJa="最新作" tone="dark" />
+        <SectionTitle no="01" title="LATEST" titleJa="最新作" />
 
         <div className="grid gap-10 md:grid-cols-[3fr_2fr] md:items-end">
           <Reveal>

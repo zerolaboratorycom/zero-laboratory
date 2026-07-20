@@ -14,10 +14,10 @@ type Props = { releases: Music[] };
  */
 export default function MusicArchive({ releases }: Props) {
   return (
-    <section id="music" className="bg-sub py-24 md:py-36">
+    <section id="music" className="py-24 md:py-36">
       <div className="mx-auto max-w-site px-5 md:px-8">
         <div className="flex items-end justify-between">
-          <SectionTitle no="04" title="MUSIC" titleJa="作品一覧" />
+          <SectionTitle no="03" title="MUSIC" titleJa="作品一覧" />
           <Reveal className="mb-12 hidden w-16 md:mb-16 md:block">
             <LaboCharacter pose="headphone" title="ヘッドホンをつけたLABOくん" />
           </Reveal>
@@ -38,7 +38,7 @@ export default function MusicArchive({ releases }: Props) {
               href={`/music/${r.slug}/`}
               className="group w-64 flex-none snap-start md:w-80"
             >
-              <div className="relative aspect-square overflow-hidden border-2 border-ink bg-paper">
+              <div className="relative aspect-square overflow-hidden border-2 border-paper bg-ink">
                 <Image
                   src={r.cover}
                   alt={`「${r.title}」ジャケット`}
@@ -47,19 +47,19 @@ export default function MusicArchive({ releases }: Props) {
                   className="object-cover transition-transform duration-700 ease-lab group-hover:scale-[1.03]"
                 />
               </div>
-              <p className="mt-4 text-[10px] tracking-[0.25em] text-ink/40">
+              <p className="mt-4 text-[10px] tracking-[0.25em] text-paper/40">
                 {r.type.toUpperCase()} / {formatDate(r.releaseDate)}
               </p>
               <h3 className="mt-1 font-display text-2xl tracking-tight transition-colors duration-300 ease-lab group-hover:text-accent">
                 {r.titleEn}
               </h3>
-              <p className="font-jp text-xs text-ink/60">「{r.title}」</p>
+              <p className="font-jp text-xs text-paper/60">「{r.title}」</p>
             </Link>
           ))}
 
           {/* 末尾の余白 + 次の実験を予告 */}
-          <div className="flex w-64 flex-none snap-start items-center justify-center border-2 border-dashed border-ink/30 md:w-80">
-            <p className="text-center font-marker text-base text-ink/50">
+          <div className="flex w-64 flex-none snap-start items-center justify-center border-2 border-dashed border-paper/30 md:w-80">
+            <p className="text-center font-marker text-base text-paper/50">
               Next Experiment
               <br />
               in progress…

@@ -10,7 +10,7 @@ export default function NotFound() {
       </div>
       <div>
         <h1 className="font-display text-6xl tracking-tight">404</h1>
-        <p className="mt-3 font-jp text-sm text-ink/60">
+        <p className="mt-3 font-jp text-sm text-paper/60">
           このページは実験に失敗したようです。
           <br />
           LABOくんも寝てしまいました。
@@ -18,7 +18,7 @@ export default function NotFound() {
       </div>
       <Link
         href="/"
-        className="border border-ink px-6 py-3 text-xs tracking-[0.2em] transition-colors duration-300 ease-lab hover:bg-ink hover:text-paper"
+        className="border-2 border-paper px-6 py-3 text-xs tracking-[0.2em] transition-colors duration-300 ease-lab hover:bg-paper hover:text-ink"
       >
         BACK TO ZERO
       </Link>

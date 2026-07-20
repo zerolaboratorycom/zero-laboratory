@@ -22,9 +22,9 @@ export default function LogSection({ entries }: Props) {
   }, []);
 
   return (
-    <section id="log" className="bg-ink px-5 py-24 md:py-36">
+    <section id="log" className="px-5 py-24 md:py-36">
       <div className="mx-auto max-w-site md:px-8">
-        <SectionTitle no="06" title="LOG" titleJa="制作日誌" tone="dark" />
+        <SectionTitle no="05" title="LOG" titleJa="制作日誌" />
 
         <div className="mx-auto max-w-3xl space-y-14">
           {groups.map((group) => (

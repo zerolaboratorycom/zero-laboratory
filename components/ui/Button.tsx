@@ -37,7 +37,7 @@ export default function Button({
   onClick,
   type = 'button',
   variant = 'outline',
-  tone = 'light',
+  tone = 'dark',
   className = '',
   ariaLabel,
 }: Props) {

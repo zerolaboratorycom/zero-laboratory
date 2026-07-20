@@ -10,7 +10,7 @@ type Props = {
 };
 
 /** 各セクション共通の見出し。EXPERIMENT No. + 英語タイトル + 日本語ラベル。 */
-export default function SectionTitle({ no, title, titleJa, tone = 'light' }: Props) {
+export default function SectionTitle({ no, title, titleJa, tone = 'dark' }: Props) {
   return (
     <Reveal className="mb-12 md:mb-16">
       <p className="font-marker text-sm text-accent">Experiment {no}</p>

@@ -6,7 +6,7 @@ import { site } from '@/lib/data/site';
 /** 黒背景フッター。Ø / ZERO LABORATORY / SNS / Copyright。 */
 export default function Footer() {
   return (
-    <footer className="bg-ink px-5 py-20 text-center text-paper">
+    <footer className="border-t border-paper/10 bg-ink px-5 py-20 text-center text-paper">
       <div className="mx-auto mb-6 w-20">
         <LaboCharacter pose="standing" title="LABOくん" />
       </div>

@@ -1,5 +1,4 @@
 import Hero from '@/components/sections/hero/Hero';
-import ManifestSection from '@/components/sections/manifest/ManifestSection';
 import LatestMusicSection from '@/components/sections/music/LatestMusicSection';
 import LiveSection from '@/components/sections/live/LiveSection';
 import MusicArchive from '@/components/sections/music/MusicArchive';
@@ -26,7 +25,6 @@ export default async function Home() {
   return (
     <main>
       <Hero />
-      <ManifestSection />
       <LatestMusicSection music={latest} />
       <LiveSection events={events} />
       <MusicArchive releases={releases} />

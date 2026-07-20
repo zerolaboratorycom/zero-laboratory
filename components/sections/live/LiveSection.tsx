@@ -18,16 +18,16 @@ export default function LiveSection({ events }: Props) {
     <section id="live" className="px-5 py-24 md:py-36">
       <div className="mx-auto max-w-site md:px-8">
         <div className="flex items-end justify-between">
-          <SectionTitle no="03" title="LIVE" titleJa="ライブ情報" />
+          <SectionTitle no="02" title="LIVE" titleJa="ライブ情報" />
           <Reveal className="mb-12 hidden w-16 md:mb-16 md:block">
             <LaboCharacter pose="guitar" title="ギターを持つLABOくん" />
           </Reveal>
         </div>
 
-        <div className="divide-y divide-ink/10 border-y border-ink/10">
+        <div className="divide-y divide-paper/10 border-y border-paper/10">
           {upcoming.length === 0 && (
             <Reveal>
-              <p className="py-10 font-jp text-sm text-ink/60">
+              <p className="py-10 font-jp text-sm text-paper/60">
                 次の実験 (ライブ) は準備中です。決まり次第ここでお知らせします。
               </p>
             </Reveal>
@@ -40,13 +40,13 @@ export default function LiveSection({ events }: Props) {
                   className="font-display text-3xl tracking-tight md:text-4xl"
                 >
                   {formatMonthDay(e.date)}
-                  <span className="ml-2 align-top text-xs tracking-[0.2em] text-ink/40">
+                  <span className="ml-2 align-top text-xs tracking-[0.2em] text-paper/40">
                     {e.date.slice(0, 4)}
                   </span>
                 </time>
                 <div>
                   <h3 className="font-jp text-base md:text-lg">{e.title}</h3>
-                  <p className="mt-1 text-xs tracking-[0.15em] text-ink/50">
+                  <p className="mt-1 text-xs tracking-[0.15em] text-paper/50">
                     {e.venue}
                     {e.open && ` / OPEN ${e.open}`}
                     {e.start && ` / START ${e.start}`}
@@ -56,7 +56,7 @@ export default function LiveSection({ events }: Props) {
                       href={e.mapUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2 inline-flex items-center gap-1.5 text-[11px] tracking-[0.15em] text-ink/60 transition-colors duration-300 ease-lab hover:text-accent"
+                      className="mt-2 inline-flex items-center gap-1.5 text-[11px] tracking-[0.15em] text-paper/60 transition-colors duration-300 ease-lab hover:text-accent"
                     >
                       <MapPin size={12} aria-hidden />
                       GOOGLE MAP
@@ -77,7 +77,7 @@ export default function LiveSection({ events }: Props) {
         {photos[0]?.photo && (
           <Reveal className="mt-14">
             <figure>
-              <div className="relative aspect-[16/9] overflow-hidden border-2 border-ink md:aspect-[21/9]">
+              <div className="relative aspect-[16/9] overflow-hidden border-2 border-paper md:aspect-[21/9]">
                 <Image
                   src={photos[0].photo}
                   alt={`${photos[0].title} のライブ写真`}
@@ -86,7 +86,7 @@ export default function LiveSection({ events }: Props) {
                   className="object-cover"
                 />
               </div>
-              <figcaption className="mt-3 text-[10px] tracking-[0.2em] text-ink/40">
+              <figcaption className="mt-3 text-[10px] tracking-[0.2em] text-paper/40">
                 {formatDate(photos[0].date)} — {photos[0].title} @ {photos[0].venue}
               </figcaption>
             </figure>
